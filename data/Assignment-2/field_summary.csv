@@ -1,0 +1,26 @@
+field_id,region,area_acres,crop_name_2023,soil_name,drainage_class,soil_ph,soil_om_pct,soil_cec,soil_clay_pct,soil_sand_pct,soil_bulk_density
+FIELD_0001,great_plains,6353.158446235238,Corn,Galva,Well drained,5.7,4.0,25.2,32.0,4.0,1.28
+FIELD_0002,great_plains,229.19273128977736,Corn,Clime,Well drained,7.5,3.0,22.1,41.0,5.0,1.32
+FIELD_0003,great_plains,4648.755227901697,Corn,Pits,Well drained,6.1,3.0,19.6,23.0,12.0,1.3
+FIELD_0004,great_plains,837.6105094139834,Winter Wheat,Coloma,Excessively drained,5.9,0.75,4.2,5.0,93.6,1.5
+FIELD_0005,great_plains,4182.351821614137,Winter Wheat,Sogn,Somewhat excessively drained,7.3,3.0,15.0,21.5,26.1,1.18
+FIELD_0006,great_plains,4184.663707509324,Corn,Water,Somewhat poorly drained,6.2,3.6,24.5,30.0,23.0,1.34
+FIELD_0007,great_plains,946.7759981627179,Soybeans,Ava,Moderately well drained,6.3,2.0,8.2,15.0,7.0,1.45
+FIELD_0008,great_plains,3130.8866010397323,Alfalfa,Galva,Well drained,5.7,4.0,25.2,32.0,4.0,1.28
+FIELD_0009,great_plains,5014.640126531131,Winter Wheat,Water,Moderately well drained,7.0,2.0,17.8,21.0,5.0,1.4
+FIELD_0010,great_plains,9282.21111134296,Soybeans,Water,Somewhat poorly drained,6.0,3.0,13.3,14.9,8.0,1.4
+FIELD_0011,great_plains,936.4658857716369,Winter Wheat,Water,Moderately well drained,5.7,3.0,20.0,24.0,7.0,1.37
+FIELD_0012,great_plains,2942.965606319296,Winter Wheat,Wymore,Moderately well drained,6.0,3.0,27.8,35.0,4.0,1.3
+FIELD_0013,great_plains,688.9553903898931,Corn,Winfield,Moderately well drained,5.6,2.5,12.7,14.3,3.0,1.38
+FIELD_0014,great_plains,3464.520966817554,Corn,Bevier,Somewhat poorly drained,6.2,3.0,24.4,30.0,6.0,1.04
+FIELD_0015,great_plains,2518.5134147530703,Alfalfa,Water,Somewhat poorly drained,6.0,3.0,13.3,14.9,8.0,1.4
+FIELD_0016,great_plains,8543.100838470966,Alfalfa,Orwood,Well drained,6.5,3.0,18.1,21.0,26.3,1.38
+FIELD_0017,great_plains,9205.474141509474,Grass/Pasture,Zook,Poorly drained,6.7,3.0,19.4,23.0,12.5,1.5
+FIELD_0018,great_plains,7072.012629748654,Soybeans,Marshall,Well drained,5.9,3.3,22.3,31.0,3.0,1.24
+FIELD_0019,great_plains,1199.766274267996,Grass/Pasture,Mixed alluvial land,Poorly drained,6.2,2.0,17.8,21.0,4.0,1.42
+FIELD_0020,great_plains,9652.289674992173,Corn,Albaton,Poorly drained,7.9,2.5,38.5,50.0,5.3,1.38
+FIELD_0021,great_plains,125.47955478031986,Corn,Sharpsburg,Moderately well drained,6.2,3.8,25.5,33.0,2.0,1.31
+FIELD_0022,great_plains,6233.614741428244,Winter Wheat,Chelsea,Excessively drained,6.5,1.0,7.5,11.5,84.3,1.53
+FIELD_0023,great_plains,8429.112633600815,Grass/Pasture,Water,Well drained,7.0,2.5,12.0,14.0,14.2,1.45
+FIELD_0024,great_plains,244.26496101713565,Corn,Water,Well drained,6.5,2.5,18.7,22.0,40.0,1.44
+FIELD_0025,great_plains,3950.0920955700585,Alfalfa,Orwood,Well drained,6.5,2.5,14.9,17.0,29.3,1.38
