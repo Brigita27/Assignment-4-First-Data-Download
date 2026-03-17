@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ag-skills-interactive-web-map"
+version = "1.0.0"
+description = "Create interactive web maps for agricultural fields"
+readme = "SKILL.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Boreal Bytes"}
+]
+dependencies = [
+    "folium>=0.14.0",
+    "geopandas>=0.14.0",
+    "pandas>=2.0.0",
+    "shapely>=2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-cov>=4.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

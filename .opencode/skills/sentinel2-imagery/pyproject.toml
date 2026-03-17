@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ag-skills-sentinel2-imagery"
+version = "1.0.0"
+description = "Download ESA Sentinel-2 satellite imagery for agricultural fields"
+readme = "SKILL.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Boreal Bytes"}
+]
+dependencies = [
+    "sentinelsat>=1.2.0",
+    "rasterio>=1.3.0",
+    "geopandas>=0.14.0",
+    "pandas>=2.0.0",
+    "shapely>=2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-cov>=4.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

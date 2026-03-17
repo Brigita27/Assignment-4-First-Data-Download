@@ -1,0 +1,7 @@
+geopandas>=0.14.0
+matplotlib>=3.7.0
+shapely>=2.0.0
+
+[dev]
+pytest>=7.0.0
+pytest-cov>=4.0.0
